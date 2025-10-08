@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Water XRPL DApp",
+  "description": "A landing page and dashboard portal for the Nexus Water XRPL DApp to calculate water usage baselines from utility bills and connect to XRPL wallets.",
+  "requestFramePermissions": []
+}
